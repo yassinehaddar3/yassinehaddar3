@@ -12,7 +12,6 @@ I build hands-on lab environments to develop practical IT skills, troubleshoot r
 ### 🐧 Linux System Administration
 ![Linux](https://img.shields.io/badge/Linux-FCC624?style=for-the-badge&logo=linux&logoColor=black)
 ![Fedora](https://img.shields.io/badge/Fedora-51A2DA?style=for-the-badge&logo=fedora&logoColor=white)
-![Bash](https://img.shields.io/badge/Bash-4EAA25?style=for-the-badge&logo=gnubash&logoColor=white)
 
 - User, group, permissions and ACL management
 - Storage administration: RAID 5, LVM, snapshots and quotas
@@ -48,7 +47,6 @@ I build hands-on lab environments to develop practical IT skills, troubleshoot r
 
 ### 🖥️ Virtualization & Infrastructure
 ![VMware](https://img.shields.io/badge/VMware_Workstation-607078?style=for-the-badge&logo=vmware&logoColor=white)
-![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
 ![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)
 
 - VMware Workstation virtual lab deployment
