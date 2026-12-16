@@ -1,4 +1,4 @@
-# 👨‍💻 Hi, I'm Yassine Haddar
+# 👨‍💻 Hi, I'm Yassine
 
 🎓 **Digital Infrastructure Student | Systems & Networks**  
 📍 ISTA NTIC Rabat, Morocco
